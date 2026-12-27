@@ -10,6 +10,9 @@ name: Supabase keep-alive
 #
 # Note: GitHub disables scheduled workflows after 60 days with no commits to
 # the repository and emails a warning first. Re-enable it from the Actions tab.
+# That happened in Dec 2026 and the project paused, so the main keep-alive now
+# runs as a Cloudflare Worker (keepalive-worker/); this workflow is the backup
+# that emails when the database is down.
 
 on:
   schedule:
